@@ -9,7 +9,7 @@ The Heart Rate Monitor Scan File shall contain a list of scanned heart rate moni
 
 | File Header | Number of Monitors | Monitor 1 | Monitor 2 | ... | Monitor n |
 |:-----------:|:-----------------:|:---------------:|:---------------:|:---:|:---------------:|
-| 44 bytes    | 1 byte            | 12 bytes        | 12 bytes        | ... | 12 bytes        |
+| 44 bytes    | 1 byte            | 16 bytes        | 16 bytes        | ... | 16 bytes        |
 
 ### File Header
 
@@ -26,7 +26,7 @@ The entries are:
 
 | Entry Type | Payload  |
 |:----------:|:--------:|
-| 1 byte     | 11 bytes |
+| 1 byte     | 15 bytes |
 
 | Type Value | Payload Description                 |
 |:----------:|:-----------------------------------:|
@@ -34,9 +34,9 @@ The entries are:
 
 #### ANT+ Heart Rate Monitor Entry
 
-These values are interpreted as binary numbers.
+All of the following values are interpreted as integers unless otherwise noted. The entries in this field are filled by third party devices and are expected to follow the [ANT+ Heart Rate Monitor Profile](https://www.thisisant.com/resources/heart-rate-monitor/).
 
-| Type   | Device Number | Signal Strength | ANT+ Manufacturer ID | Serial Number LSB | Serial Number MSB | Hardware version | Software version | Model Number |
-|:------:|:---------------:|:----------------:|:----------------------:|-------------------:|---------------------:|-----------:|------------:|----------------:|
-| 1 byte = 0 | 4 bytes            | 1 byte              | 1 byte           | 1 byte              | 1 byte           |1 byte              | 1 byte           | 1 byte           |
+| Type   | ANT+ Device Number | Signal Strength | ANT+ Manufacturer ID | Serial Number LSB | Serial Number MSB | Hardware version | Software version | Model Number | Calculated Serial Number |
+|:------:|:---------------:|:----------------:|:----------------------:|-------------------:|---------------------:|-----------:|------------:|----------------:|----------------:|
+| 1 byte = 0 | 4 bytes            | 1 byte              | 1 byte           | 1 byte              | 1 byte           |1 byte              | 1 byte           | 1 byte           | 4 bytes |
 
