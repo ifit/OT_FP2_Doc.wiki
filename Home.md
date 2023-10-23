@@ -4,12 +4,12 @@
 # Files
 The following are the files with their associated methods that will be able to be interacted with.
 
-[FitPro2System](#fit-pro-2-system)
-[FitPro2Callback](#fit-pro-2-callback)
-[FitPro2AdvancedCallback](#fit-pro-2-advanced-callback)
-[CommunicationCallback](#communication-callback)
-[FitPro2Device](#fit-pro-2-device)
-[FeatureWithData](#feature-with-data)
+* [FitPro2System](#fit-pro-2-system)
+* [FitPro2Callback](#fit-pro-2-callback)
+* [FitPro2AdvancedCallback](#fit-pro-2-advanced-callback)
+* [CommunicationCallback](#communication-callback)
+* [FitPro2Device](#fit-pro-2-device)
+* [FeatureWithData](#feature-with-data)
 
 ### FitPro2System
 ```java
